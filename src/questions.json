@@ -1,0 +1,948 @@
+[
+  {
+    "category": "Principles of American Government",
+    "question": "What is the form of government of the United States?",
+    "answers": ["Republic", "Constitution-based federal republic", "Representative democracy"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "What is the supreme law of the land?",
+    "answers": ["U.S. Constitution"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "Name one thing the U.S. Constitution does.",
+    "answers": [
+      "Forms the government",
+      "Defines powers of government",
+      "Defines the parts of government",
+      "Protects the rights of the people"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "The U.S. Constitution starts with the words \"We the People.\" What does \"We the People\" mean?",
+    "answers": [
+      "Self-government",
+      "Popular sovereignty",
+      "Consent of the governed",
+      "People should govern themselves",
+      "Social contract"
+    ],
+    "hint": "Focus on the U.S. Constitution and what it establishes or protects."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "How are changes made to the U.S. Constitution?",
+    "answers": ["Amendments", "The amendment process"],
+    "hint": "Focus on the U.S. Constitution and what it establishes or protects."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "What does the Bill of Rights protect?",
+    "answers": [
+      "The basic rights of Americans",
+      "The basic rights of people living in the United States"
+    ],
+    "hint": "Think about freedoms protected for people living in the United States."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "How many amendments does the U.S. Constitution have?",
+    "answers": ["Twenty-seven (27)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "Why is the Declaration of Independence important?",
+    "answers": [
+      "It says America is free from British control",
+      "It says all people are created equal",
+      "It identifies inherent rights",
+      "It identifies individual freedoms"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "What founding document said the American colonies were free from Britain?",
+    "answers": ["Declaration of Independence"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.",
+    "answers": [
+      "Equality",
+      "Liberty",
+      "Social contract",
+      "Natural rights",
+      "Limited government",
+      "Self-government"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "The words \"Life, Liberty, and the pursuit of Happiness\" are in what founding document?",
+    "answers": ["Declaration of Independence"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "What is the economic system of the United States?",
+    "answers": ["Capitalism", "Free market economy"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "What is the rule of law?",
+    "answers": [
+      "Everyone must follow the law",
+      "Leaders must obey the law",
+      "Government must obey the law",
+      "No one is above the law"
+    ],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "Many documents influenced the U.S. Constitution. Name one.",
+    "answers": [
+      "Declaration of Independence",
+      "Articles of Confederation",
+      "Federalist Papers",
+      "Anti-Federalist Papers",
+      "Virginia Declaration of Rights",
+      "Fundamental Orders of Connecticut",
+      "Mayflower Compact",
+      "Iroquois Great Law of Peace"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Principles of American Government",
+    "question": "There are three branches of government. Why?",
+    "answers": [
+      "So one part does not become too powerful",
+      "Checks and balances",
+      "Separation of powers"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name the three branches of government.",
+    "answers": ["Legislative, executive, and judicial", "Congress, president, and the courts"],
+    "hint": "Think about the three branches of the U.S. government and their roles."
+  },
+  {
+    "category": "System of Government",
+    "question": "The President of the United States is in charge of which branch of government?",
+    "answers": ["Executive branch"],
+    "hint": "Think about the three branches of the U.S. government and their roles."
+  },
+  {
+    "category": "System of Government",
+    "question": "What part of the federal government writes laws?",
+    "answers": ["U.S. Congress", "Legislative branch"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "System of Government",
+    "question": "What are the two parts of the U.S. Congress?",
+    "answers": ["Senate and House of Representatives"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name one power of the U.S. Congress.",
+    "answers": ["Writes laws", "Declares war", "Makes the federal budget"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "System of Government",
+    "question": "How many U.S. senators are there?",
+    "answers": ["One hundred (100)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "How long is a term for a U.S. senator?",
+    "answers": ["Six (6) years"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who is one of your state\u2019s U.S. senators now?",
+    "answers": ["Answers will vary"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "How many voting members are in the House of Representatives?",
+    "answers": ["Four hundred thirty-five (435)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "How long is a term for a member of the House of Representatives?",
+    "answers": ["Two (2) years"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+    "answers": ["To more closely follow public opinion"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "How many senators does each state have?",
+    "answers": ["Two (2)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "Why does each state have two senators?",
+    "answers": ["Equal representation", "The Great Compromise"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name your U.S. representative.",
+    "answers": ["Answers will vary"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the name of the Speaker of the House of Representatives now?",
+    "answers": ["Visit uscis.gov/citizenship/testupdates"],
+    "hint": "Recall the official title or name currently used."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who does a U.S. senator represent?",
+    "answers": ["Citizens of their state", "People of their state"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who elects U.S. senators?",
+    "answers": ["Citizens from their state"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who does a member of the House of Representatives represent?",
+    "answers": ["Citizens in their district", "People in their district"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who elects members of the House of Representatives?",
+    "answers": ["Citizens from their district"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Some states have more representatives than other states. Why?",
+    "answers": ["Because of the state\u2019s population"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "The President of the United States is elected for how many years?",
+    "answers": ["Four (4) years"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "The President of the United States can serve only two terms. Why?",
+    "answers": [
+      "Because of the 22nd Amendment",
+      "To keep the president from becoming too powerful"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the name of the President of the United States now?",
+    "answers": ["Visit uscis.gov/citizenship/testupdates"],
+    "hint": "Recall the official title or name currently used."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the name of the Vice President of the United States now?",
+    "answers": ["Visit uscis.gov/citizenship/testupdates"],
+    "hint": "Recall the official title or name currently used."
+  },
+  {
+    "category": "System of Government",
+    "question": "If the president can no longer serve, who becomes president?",
+    "answers": ["The Vice President"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name one power of the president.",
+    "answers": [
+      "Signs bills into law",
+      "Vetoes bills",
+      "Enforces laws",
+      "Commander in Chief",
+      "Chief diplomat",
+      "Appoints federal judges"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who is Commander in Chief of the U.S. military?",
+    "answers": ["The President"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who signs bills to become laws?",
+    "answers": ["The President"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who vetoes bills?",
+    "answers": ["The President"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who appoints federal judges?",
+    "answers": ["The President"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "The executive branch has many parts. Name one.",
+    "answers": ["President", "Cabinet", "Federal departments and agencies"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "System of Government",
+    "question": "What does the President\u2019s Cabinet do?",
+    "answers": ["Advises the President"],
+    "hint": "Think about the role or identity of the U.S. president."
+  },
+  {
+    "category": "System of Government",
+    "question": "What are two Cabinet-level positions?",
+    "answers": [
+      "Attorney General",
+      "Secretary of State",
+      "Secretary of Defense",
+      "Secretary of the Treasury",
+      "Secretary of Homeland Security"
+    ],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "System of Government",
+    "question": "Why is the Electoral College important?",
+    "answers": [
+      "It decides who is elected president",
+      "It provides a compromise between popular election and congressional selection"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is one part of the judicial branch?",
+    "answers": ["Supreme Court", "Federal Courts"],
+    "hint": "Think about the three branches of the U.S. government and their roles."
+  },
+  {
+    "category": "System of Government",
+    "question": "What does the judicial branch do?",
+    "answers": [
+      "Reviews laws",
+      "Explains laws",
+      "Resolves disputes",
+      "Decides if a law goes against the Constitution"
+    ],
+    "hint": "Think about the three branches of the U.S. government and their roles."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the highest court in the United States?",
+    "answers": ["Supreme Court"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "System of Government",
+    "question": "How many seats are on the Supreme Court?",
+    "answers": ["Nine (9)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "How many Supreme Court justices are usually needed to decide a case?",
+    "answers": ["Five (5)"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "How long do Supreme Court justices serve?",
+    "answers": ["Life", "Lifetime appointment", "Until retirement"],
+    "hint": "This question is asking for a specific number or length of time."
+  },
+  {
+    "category": "System of Government",
+    "question": "Supreme Court justices serve for life. Why?",
+    "answers": ["To be independent of politics", "To limit outside political influence"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who is the Chief Justice of the United States now?",
+    "answers": ["Visit uscis.gov/citizenship/testupdates"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name one power that is only for the federal government.",
+    "answers": [
+      "Print paper money",
+      "Mint coins",
+      "Declare war",
+      "Create an army",
+      "Make treaties",
+      "Set foreign policy"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "System of Government",
+    "question": "Name one power that is only for the states.",
+    "answers": [
+      "Provide schooling",
+      "Provide police protection",
+      "Provide fire protection",
+      "Give a driver\u2019s license",
+      "Approve zoning"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the purpose of the 10th Amendment?",
+    "answers": ["Powers not given to the federal government belong to the states or the people"],
+    "hint": "Think about changes to the Constitution and voting or rights expansions."
+  },
+  {
+    "category": "System of Government",
+    "question": "Who is the governor of your state now?",
+    "answers": ["Answers will vary"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "System of Government",
+    "question": "What is the capital of your state?",
+    "answers": ["Answers will vary"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "There are four amendments to the U.S. Constitution about who can vote. Describe one.",
+    "answers": [
+      "Citizens 18 and older can vote",
+      "No poll tax",
+      "Women and men can vote",
+      "Citizens of any race can vote"
+    ],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+    "answers": ["Citizens", "U.S. citizens"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "What are three rights of everyone living in the United States?",
+    "answers": [
+      "Freedom of expression",
+      "Freedom of speech",
+      "Freedom of assembly",
+      "Freedom to petition",
+      "Freedom of religion",
+      "Right to bear arms"
+    ],
+    "hint": "Think about freedoms protected for people living in the United States."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "What do we show loyalty to when we say the Pledge of Allegiance?",
+    "answers": ["The United States", "The flag"],
+    "hint": "This question is asking for a specific year or historical period."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "Name two promises that new citizens make in the Oath of Allegiance.",
+    "answers": [
+      "Give up loyalty to other countries",
+      "Defend the Constitution",
+      "Obey the laws",
+      "Serve in the military if needed",
+      "Serve the nation if needed",
+      "Be loyal to the United States"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "How can people become United States citizens?",
+    "answers": ["Be born in the United States", "Naturalize", "Derive citizenship"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "What are two examples of civic participation in the United States?",
+    "answers": [
+      "Vote",
+      "Run for office",
+      "Join a political party",
+      "Help with a campaign",
+      "Join a civic group",
+      "Contact elected officials"
+    ],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "What is one way Americans can serve their country?",
+    "answers": [
+      "Vote",
+      "Pay taxes",
+      "Obey the law",
+      "Serve in the military",
+      "Run for office",
+      "Work for government"
+    ],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "Why is it important to pay federal taxes?",
+    "answers": [
+      "Required by law",
+      "Fund the federal government",
+      "Required by the Constitution",
+      "Civic duty"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Rights and Responsibilities",
+    "question": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+    "answers": ["Required by law", "Civic duty", "Makes the draft fair"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "The colonists came to America for many reasons. Name one.",
+    "answers": [
+      "Freedom",
+      "Political liberty",
+      "Religious freedom",
+      "Economic opportunity",
+      "Escape persecution"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Who lived in America before the Europeans arrived?",
+    "answers": ["American Indians", "Native Americans"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "What group of people was taken and sold as slaves?",
+    "answers": ["Africans", "People from Africa"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "What war did the Americans fight to win independence from Britain?",
+    "answers": ["American Revolution", "Revolutionary War", "War for Independence"],
+    "hint": "Recall the name or reason for a major U.S. military conflict."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Name one reason why the Americans declared independence from Britain.",
+    "answers": [
+      "High taxes",
+      "Taxation without representation",
+      "Quartering of soldiers",
+      "Lack of self-government",
+      "Boston Massacre",
+      "Boston Tea Party"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Who wrote the Declaration of Independence?",
+    "answers": ["Thomas Jefferson"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "When was the Declaration of Independence adopted?",
+    "answers": ["July 4, 1776"],
+    "hint": "This question is asking for a specific year or historical period."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Name one important event of the American Revolution.",
+    "answers": [
+      "Bunker Hill",
+      "Declaration of Independence",
+      "Saratoga",
+      "Valley Forge",
+      "Yorktown"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "There were 13 original states. Name five.",
+    "answers": [
+      "New Hampshire",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "Virginia",
+      "North Carolina",
+      "South Carolina",
+      "Georgia"
+    ],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "What founding document was written in 1787?",
+    "answers": ["U.S. Constitution"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Name one writer of the Federalist Papers.",
+    "answers": ["James Madison", "Alexander Hamilton", "John Jay", "Publius"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Why were the Federalist Papers important?",
+    "answers": [
+      "They helped people understand the Constitution",
+      "They supported passing the Constitution"
+    ],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Benjamin Franklin is famous for many things. Name one.",
+    "answers": [
+      "Founded public libraries",
+      "First Postmaster General",
+      "Inventor",
+      "U.S. diplomat"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "George Washington is famous for many things. Name one.",
+    "answers": ["Father of Our Country", "First president", "General of the Continental Army"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Thomas Jefferson is famous for many things. Name one.",
+    "answers": ["Writer of the Declaration", "Third president", "Louisiana Purchase"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "James Madison is famous for many things. Name one.",
+    "answers": [
+      "Father of the Constitution",
+      "Fourth president",
+      "Writer of the Federalist Papers"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Colonial Period and Independence",
+    "question": "Alexander Hamilton is famous for many things. Name one.",
+    "answers": ["First Secretary of the Treasury", "Writer of the Federalist Papers"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "1800s",
+    "question": "What territory did the United States buy from France in 1803?",
+    "answers": ["Louisiana Territory"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "1800s",
+    "question": "Name one war fought by the United States in the 1800s.",
+    "answers": ["War of 1812", "Mexican-American War", "Civil War", "Spanish-American War"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "1800s",
+    "question": "Name the U.S. war between the North and the South.",
+    "answers": ["The Civil War"],
+    "hint": "Recall the name or reason for a major U.S. military conflict."
+  },
+  {
+    "category": "1800s",
+    "question": "Name one important event of the Civil War.",
+    "answers": ["Fort Sumter", "Emancipation Proclamation", "Gettysburg", "Appomattox"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "1800s",
+    "question": "Abraham Lincoln is famous for many things. Name one.",
+    "answers": ["Freed the slaves", "Saved the Union", "Led the Civil War", "16th president"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "1800s",
+    "question": "What did the Emancipation Proclamation do?",
+    "answers": ["Freed the slaves", "Freed slaves in the Confederacy"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "1800s",
+    "question": "What U.S. war ended slavery?",
+    "answers": ["The Civil War"],
+    "hint": "Recall the name or reason for a major U.S. military conflict."
+  },
+  {
+    "category": "1800s",
+    "question": "What amendment made people U.S. citizens if born or naturalized in the United States?",
+    "answers": ["14th Amendment"],
+    "hint": "Think about changes to the Constitution and voting or rights expansions."
+  },
+  {
+    "category": "1800s",
+    "question": "When did all men get the right to vote?",
+    "answers": ["After the Civil War", "15th Amendment", "1870"],
+    "hint": "This question is asking for a specific year or historical period."
+  },
+  {
+    "category": "1800s",
+    "question": "Name one leader of the women\u2019s rights movement in the 1800s.",
+    "answers": ["Susan B. Anthony", "Elizabeth Cady Stanton", "Sojourner Truth", "Harriet Tubman"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Name one war fought by the United States in the 1900s.",
+    "answers": ["World War I", "World War II", "Korean War", "Vietnam War", "Gulf War"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Why did the United States enter World War I?",
+    "answers": ["Germany attacked U.S. ships", "To support the Allied Powers"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Recent American History",
+    "question": "When did all women get the right to vote?",
+    "answers": ["1920", "19th Amendment"],
+    "hint": "This question is asking for a specific year or historical period."
+  },
+  {
+    "category": "Recent American History",
+    "question": "What was the Great Depression?",
+    "answers": ["Longest economic recession in modern history"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Recent American History",
+    "question": "When did the Great Depression start?",
+    "answers": ["1929", "Stock market crash of 1929"],
+    "hint": "This question is asking for a specific year or historical period."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Who was president during the Great Depression and World War II?",
+    "answers": ["Franklin Roosevelt"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Why did the United States enter World War II?",
+    "answers": ["Attack on Pearl Harbor", "To support the Allies"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Dwight Eisenhower is famous for many things. Name one.",
+    "answers": ["World War II general", "34th president", "Interstate Highway System"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Who was the United States\u2019 main rival during the Cold War?",
+    "answers": ["Soviet Union", "USSR"],
+    "hint": "Think about the person or group responsible for this role or action."
+  },
+  {
+    "category": "Recent American History",
+    "question": "During the Cold War, what was one main concern of the United States?",
+    "answers": ["Communism", "Nuclear war"],
+    "hint": "Recall the name or reason for a major U.S. military conflict."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Why did the United States enter the Korean War?",
+    "answers": ["To stop the spread of communism"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Why did the United States enter the Vietnam War?",
+    "answers": ["To stop the spread of communism"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Recent American History",
+    "question": "What did the civil rights movement do?",
+    "answers": ["Fought to end racial discrimination"],
+    "hint": "Think about freedoms protected for people living in the United States."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Martin Luther King Jr. is famous for many things. Name one.",
+    "answers": ["Fought for civil rights", "Worked for equality"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Why did the United States enter the Persian Gulf War?",
+    "answers": ["To force Iraq out of Kuwait"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Recent American History",
+    "question": "What major event happened on September 11, 2001?",
+    "answers": ["Terrorist attacks", "World Trade Center attack", "Pentagon attack"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Name one U.S. military conflict after September 11, 2001.",
+    "answers": ["War on Terror", "War in Afghanistan", "War in Iraq"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Name one American Indian tribe in the United States.",
+    "answers": ["Apache", "Cherokee", "Navajo", "Sioux", "Seminole"],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Recent American History",
+    "question": "Name one example of an American innovation.",
+    "answers": [
+      "Light bulb",
+      "Automobile",
+      "Skyscrapers",
+      "Airplane",
+      "Assembly line",
+      "Moon landing"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Symbols",
+    "question": "What is the capital of the United States?",
+    "answers": ["Washington, D.C."],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Symbols",
+    "question": "Where is the Statue of Liberty?",
+    "answers": ["New York Harbor", "Liberty Island"],
+    "hint": "Think about a geographic location in the United States."
+  },
+  {
+    "category": "Symbols",
+    "question": "Why does the flag have 13 stripes?",
+    "answers": ["13 original colonies"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Symbols",
+    "question": "Why does the flag have 50 stars?",
+    "answers": ["One for each state", "50 states"],
+    "hint": "Think about the purpose or reason behind this rule or event."
+  },
+  {
+    "category": "Symbols",
+    "question": "What is the name of the national anthem?",
+    "answers": ["The Star-Spangled Banner"],
+    "hint": "Recall the official title or name currently used."
+  },
+  {
+    "category": "Symbols",
+    "question": "What does \"E Pluribus Unum\" mean?",
+    "answers": ["Out of many, one"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Holidays",
+    "question": "What is Independence Day?",
+    "answers": ["Holiday celebrating U.S. independence", "The country\u2019s birthday"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Holidays",
+    "question": "Name three national U.S. holidays.",
+    "answers": [
+      "New Year\u2019s Day",
+      "Independence Day",
+      "Thanksgiving",
+      "Christmas",
+      "Veterans Day",
+      "Memorial Day"
+    ],
+    "hint": "Any correct example from U.S. civics or history will work."
+  },
+  {
+    "category": "Holidays",
+    "question": "What is Memorial Day?",
+    "answers": ["Honors soldiers who died in military service"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  },
+  {
+    "category": "Holidays",
+    "question": "What is Veterans Day?",
+    "answers": ["Honors people who served in the military"],
+    "hint": "Think about basic U.S. civics knowledge related to this question."
+  }
+]
